@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Casino</string>
+
+    <string name="config_theme_label">Casino-Stil</string>
+    <string name="config_theme_gold">Klassik Gold</string>
+    <string name="config_theme_ruby">Karmesin Rubin</string>
+    <string name="config_theme_emerald">Smaragd Club</string>
+    <string name="config_theme_platinum">Mitternacht Platin</string>
+
+    <string name="config_wake_spin_label">Spin beim Aufwecken</string>
+    <string name="config_minute_spin_label">Spin bei Minutenwechsel</string>
+    <string name="config_colon_label">Blinkender Doppelpunkt</string>
+    <string name="config_hint_label">Dreh-Hinweis</string>
+</resources>
